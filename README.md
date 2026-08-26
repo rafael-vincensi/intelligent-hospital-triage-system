@@ -331,9 +331,3 @@ python bot.py
 - Integration with additional communication channels.
 - Improvements to AI models and clinical embeddings.
 - Cloud deployment.
-
----
-
-# 👨‍💻 Author
-
-**Rafael Vincensi de Miranda**
